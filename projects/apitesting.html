@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>API Testing | Renaldi</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/profile.png" />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --purple: #0891b2;
+        --purple-dark: #0e7490;
+        --orange: #1f2937;
+        --tint: #f1f5f9;
+        --ink: #111827;
+        --muted: #64748b;
+        --hair: #e2e8f0;
+      }
+      html,
+      body {
+        overflow-x: hidden;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: var(--ink);
+      }
+      h1,
+      h2,
+      h3,
+      .font-display {
+        font-family: "Sora", sans-serif;
+      }
+      .font-mono {
+        font-family: "JetBrains Mono", monospace;
+      }
+      .badge {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.04em;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-[#111827] scroll-smooth">
+    <!-- Nav -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#e2e8f0]"
+    >
+      <div
+        class="container mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <a
+          href="../index.html"
+          class="font-display font-bold text-lg text-[#111827]"
+        >
+          Renaldi<span class="text-[#0891b2]">.</span>
+        </a>
+
+        <a
+          href="../index.html#projects"
+          class="inline-flex items-center gap-2 text-sm font-semibold text-[#64748b] hover:text-[#0891b2] transition"
+        >
+          <i class="fa-solid fa-arrow-left text-xs"></i>
+          <span class="hidden sm:inline">Kembali ke Portofolio</span>
+          <span class="sm:hidden">Kembali</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Project Detail -->
+    <main class="py-16 md:py-20">
+      <div class="container mx-auto px-6 max-w-4xl">
+        <!-- Project Header -->
+        <section class="mb-14" data-aos="fade-up">
+          <div class="flex flex-wrap items-center gap-3 mb-6">
+            <span
+              class="font-mono text-xs text-[#0891b2] bg-[#f1f5f9] px-2.5 py-1 rounded-full"
+              >01</span
+            >
+            <span class="badge text-[#64748b] uppercase">API Testing</span>
+          </div>
+
+          <h1
+            class="text-3xl md:text-4xl font-bold text-[#111827] mb-5 leading-tight"
+          >
+            API Testing — <span class="text-[#0891b2]">DummyJSON</span>
+          </h1>
+
+          <p
+            class="text-[#64748b] text-base md:text-lg leading-relaxed max-w-2xl"
+          >
+            Pengujian REST API menggunakan Postman pada DummyJSON untuk
+            memvalidasi request, response, status code, dan data yang
+            dikembalikan oleh API.
+          </p>
+        </section>
+
+        <!-- Google Sheet -->
+        <section class="mb-14" data-aos="fade-up">
+          <div
+            class="bg-[#f1f5f9] border border-[#e2e8f0] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6"
+          >
+            <div class="min-w-0">
+              <h2 class="text-xl font-bold mb-2">Test Case Documentation</h2>
+              <p class="text-[#64748b] text-sm md:text-base">
+                Lihat dokumentasi test case dan hasil pengujian secara lengkap.
+              </p>
+            </div>
+
+            <a
+              href="https://docs.google.com/spreadsheets/d/1ycCTRpxUayKt3fUQXbOgrA_OX9VdXg9ADvlE93ccBjE/edit?usp=sharing"
+              target="_blank"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0891b2] text-white text-sm font-semibold rounded-full hover:bg-[#0e7490] transition whitespace-nowrap shrink-0"
+            >
+              <i class="fa-solid fa-table"></i>
+              View Test Case
+            </a>
+          </div>
+        </section>
+
+        <!-- Divider -->
+        <div class="border-t border-[#e2e8f0] mb-14"></div>
+
+        <!-- Project Overview -->
+        <section class="mb-14" data-aos="fade-up">
+          <span class="badge text-[#0e7490] uppercase block mb-2"
+            >Overview</span
+          >
+
+          <h2 class="text-2xl md:text-3xl font-bold mb-6">Tentang Project</h2>
+
+          <div
+            class="space-y-4 text-[#64748b] text-sm md:text-base leading-relaxed"
+          >
+            <p>
+              Project ini merupakan praktik API Testing menggunakan
+              <strong class="text-[#111827]">Postman</strong> dengan
+              <strong class="text-[#111827]">DummyJSON</strong> sebagai REST API
+              yang diuji.
+            </p>
+
+            <p>
+              Pengujian dilakukan untuk memastikan setiap endpoint dapat
+              menerima request dengan benar dan menghasilkan response sesuai
+              dengan expected result. Pengujian juga mencakup validasi status
+              code dan response menggunakan test script di Postman.
+            </p>
+
+            <p>
+              Project ini menggunakan
+              <strong class="text-[#111827]">Postman Collection Runner</strong>
+              untuk menjalankan seluruh test secara otomatis dan memastikan
+              hasil pengujian dapat direproduksi secara konsisten.
+            </p>
+          </div>
+        </section>
+
+        <!-- Testing Scope -->
+        <section class="mb-14" data-aos="fade-up">
+          <span class="badge text-[#0e7490] uppercase block mb-2"
+            >Testing Scope</span
+          >
+
+          <h2 class="text-2xl md:text-3xl font-bold mb-8">Scope Pengujian</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Scope 01 -->
+            <div class="bg-white border border-[#e2e8f0] rounded-2xl p-5">
+              <div class="flex items-center gap-3 mb-3">
+                <i class="fa-solid fa-paper-plane text-[#0891b2]"></i>
+                <h3 class="font-bold">Request Validation</h3>
+              </div>
+
+              <p class="text-[#64748b] text-sm leading-relaxed">
+                Memvalidasi method, endpoint, parameter, request body, dan data
+                yang dikirim ke API.
+              </p>
+            </div>
+
+            <!-- Scope 02 -->
+            <div class="bg-white border border-[#e2e8f0] rounded-2xl p-5">
+              <div class="flex items-center gap-3 mb-3">
+                <i class="fa-solid fa-code text-[#0891b2]"></i>
+                <h3 class="font-bold">Response Validation</h3>
+              </div>
+
+              <p class="text-[#64748b] text-sm leading-relaxed">
+                Memvalidasi response API berdasarkan status code, struktur
+                response, dan data yang dikembalikan.
+              </p>
+            </div>
+
+            <!-- Scope 03 -->
+            <div class="bg-white border border-[#e2e8f0] rounded-2xl p-5">
+              <div class="flex items-center gap-3 mb-3">
+                <i class="fa-solid fa-circle-check text-[#0891b2]"></i>
+                <h3 class="font-bold">Automated Assertions</h3>
+              </div>
+
+              <p class="text-[#64748b] text-sm leading-relaxed">
+                Menggunakan test script Postman untuk melakukan assertion
+                terhadap response API.
+              </p>
+            </div>
+
+            <!-- Scope 04 -->
+            <div class="bg-white border border-[#e2e8f0] rounded-2xl p-5">
+              <div class="flex items-center gap-3 mb-3">
+                <i class="fa-solid fa-rotate text-[#0891b2]"></i>
+                <h3 class="font-bold">Collection Runner</h3>
+              </div>
+
+              <p class="text-[#64748b] text-sm leading-relaxed">
+                Menjalankan seluruh request dan test secara berurutan
+                menggunakan Postman Collection Runner.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Test Result -->
+        <section class="mb-14" data-aos="fade-up">
+          <span class="badge text-[#0e7490] uppercase block mb-2"
+            >Test Result</span
+          >
+
+          <h2 class="text-2xl md:text-3xl font-bold mb-8">Hasil Pengujian</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Total Test -->
+            <div class="bg-[#f1f5f9] border border-[#e2e8f0] rounded-2xl p-6">
+              <span class="text-sm text-[#64748b]"> Total Request / Test </span>
+
+              <div class="flex items-end gap-2 mt-2">
+                <span class="text-3xl font-bold text-[#111827]"> 29 </span>
+                <span class="text-sm text-[#64748b] mb-1"> test </span>
+              </div>
+            </div>
+
+            <!-- Passed -->
+            <div class="bg-[#f1f5f9] border border-[#e2e8f0] rounded-2xl p-6">
+              <span class="text-sm text-[#64748b]"> Test Passed </span>
+
+              <div class="flex items-end gap-2 mt-2">
+                <span class="text-3xl font-bold text-[#0891b2]"> 29 </span>
+                <span class="text-sm text-[#64748b] mb-1"> passed </span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-[#64748b] text-sm md:text-base leading-relaxed mt-6">
+            Seluruh 29 test yang dijalankan menggunakan Collection Runner
+            berhasil passed tanpa adanya failed assertion.
+          </p>
+        </section>
+
+        <!-- Project Screenshot -->
+        <section data-aos="fade-up">
+          <span class="badge text-[#0e7490] uppercase block mb-2"
+            >Dokumentasi</span
+          >
+
+          <h2 class="text-2xl md:text-3xl font-bold mb-8">
+            Screenshot Hasil Testing
+          </h2>
+
+          <div class="space-y-10">
+            <!-- Screenshot 01 -->
+            <div data-aos="fade-up">
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-code text-[#0891b2] text-sm"></i>
+                <span class="font-mono text-xs text-[#64748b]">
+                  POSTMAN-COLLECTION.WEBP
+                </span>
+              </div>
+
+              <div
+                class="bg-white border border-[#e2e8f0] rounded-2xl shadow-sm overflow-hidden"
+              >
+                <img
+                  src="../assets/images/postman_collection.png"
+                  alt="Postman API Testing Collection"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+
+              <p
+                class="text-[#64748b] text-sm md:text-base leading-relaxed mt-4"
+              >
+                Postman Collection yang digunakan untuk mengorganisasi request
+                dan test case API berdasarkan endpoint yang diuji.
+              </p>
+            </div>
+
+            <!-- Screenshot 02 -->
+            <div data-aos="fade-up">
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-code text-[#0891b2] text-sm"></i>
+                <span class="font-mono text-xs text-[#64748b]">
+                  API-RESPONSE.WEBP
+                </span>
+              </div>
+
+              <div
+                class="bg-white border border-[#e2e8f0] rounded-2xl shadow-sm overflow-hidden"
+              >
+                <img
+                  src="../assets/images/api-response.png"
+                  alt="API Response Testing"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+
+              <p
+                class="text-[#64748b] text-sm md:text-base leading-relaxed mt-4"
+              >
+                Pengujian response API untuk memastikan status code, response
+                body, dan data yang dikembalikan sesuai dengan expected result.
+              </p>
+            </div>
+
+            <!-- Screenshot 03 -->
+            <div data-aos="fade-up">
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-code text-[#0891b2] text-sm"></i>
+                <span class="font-mono text-xs text-[#64748b]">
+                  COLLECTION-RUNNER.WEBP
+                </span>
+              </div>
+
+              <div
+                class="bg-white border border-[#e2e8f0] rounded-2xl shadow-sm overflow-hidden"
+              >
+                <img
+                  src="../assets/images/api-collectionrunner.png"
+                  alt="Postman Collection Runner Result"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+
+              <p
+                class="text-[#64748b] text-sm md:text-base leading-relaxed mt-4"
+              >
+                Hasil Collection Runner menunjukkan 29 test berhasil dijalankan
+                dengan seluruh assertion berstatus passed.
+              </p>
+            </div>
+
+            <!-- Screenshot 02 -->
+            <div data-aos="fade-up">
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-code text-[#0891b2] text-sm"></i>
+                <span class="font-mono text-xs text-[#64748b]">
+                  TEST-SCRIPT.WEBP
+                </span>
+              </div>
+
+              <div
+                class="bg-white border border-[#e2e8f0] rounded-2xl shadow-sm overflow-hidden"
+              >
+                <img
+                  src="../assets/images/api-script.png"
+                  alt="Postman Test Script"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+
+              <p
+                class="text-[#64748b] text-sm md:text-base leading-relaxed mt-4"
+              >
+                Test script pada Postman digunakan untuk melakukan automated
+                assertion terhadap response API.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Back link (bottom) -->
+        <div class="mt-16 pt-8 border-t border-[#e2e8f0]" data-aos="fade-up">
+          <a
+            href="../index.html#projects"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-[#0891b2] hover:text-[#1f2937] transition"
+          >
+            <i class="fa-solid fa-arrow-left text-xs"></i>
+            Kembali ke semua proyek
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#e2e8f0] py-8">
+      <div class="container mx-auto px-6 text-center">
+        <p class="text-sm text-[#64748b]">
+          © 2026 Renaldi. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 600, once: true, offset: 40 });
+    </script>
+  </body>
+</html>
+```
