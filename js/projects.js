@@ -8,7 +8,7 @@ const projects = [
     category: "API Testing",
     description:
       "Pengujian REST API menggunakan Postman pada DummyJSON untuk memvalidasi request, response, status code, dan automated testing.",
-    link: "projects/api-testing.html",
+    link: "projects/apitesting.html",
   },
 
   {
