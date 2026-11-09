@@ -4,6 +4,13 @@
 
 const projects = [
   {
+    title: "SQL Testing — HRIS Database",
+    category: "Database / SQL Testing",
+    description:
+      "Pengujian database HRIS menggunakan SQL melalui DBeaver. Test case disusun menggunakan spreadsheet untuk memvalidasi data dan hasil eksekusi query.",
+    link: "projects/sqltesting.html",
+  },
+  {
     title: "API Testing — DummyJSON",
     category: "API Testing",
     description:
